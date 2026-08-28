@@ -1,0 +1,150 @@
+.cancel-login-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cancel-login-card {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e3e3e3;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.cancel-login-title {
+  font-size: 24px;
+  color: tomato;
+  margin-bottom: 10px;
+}
+
+.cancel-login-description {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.cancel-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.input-field {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: tomato;
+  box-shadow: 0 0 0 2px rgba(255, 99, 71, 0.15);
+}
+
+.msg.error {
+  background: #ffe0e0;
+  color: #a40000;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.login-btn {
+  margin-top: 4px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  background: tomato;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.login-btn:hover {
+  background: #e24e32;
+}
+
+.login-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+/* Popup dialog */
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.dialog-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 24px 20px;
+  max-width: 380px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+
+.dialog-box h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: tomato;
+}
+
+.dialog-box p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.dialog-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: tomato;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.dialog-btn:hover {
+  background: #e24e32;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .cancel-login-card {
+    padding: 18px;
+  }
+
+  .cancel-login-title {
+    font-size: 20px;
+  }
+}

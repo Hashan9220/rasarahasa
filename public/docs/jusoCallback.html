@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Address Callback</title>
+  <script>
+    function sendAddressToParent() {
+      try {
+        // 1. Get the address data from the URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        
+        // 2. Create the data object from the parameters
+        // The Juso API sends all these fields
+        const addressData = {
+          roadFullAddr: urlParams.get("roadFullAddr"),
+          roadAddrPart1: urlParams.get("roadAddrPart1"),
+          addrDetail: urlParams.get("addrDetail"),
+          zipNo: urlParams.get("zipNo"),
+          engAddr: urlParams.get("engAddr"),
+          // Add any other fields you might need
+        };
+
+        // 3. Send this data object to the main window (your React app)
+        // This MUST match the 'type' your React app is listening for
+        if (window.opener) {
+          window.opener.postMessage({
+            type: "JUSO_SELECTED",
+            data: addressData
+          }, "*"); // In production, replace "*" with your site's origin
+        }
+
+        // 4. Close this popup window
+        window.close();
+
+      } catch (error) {
+        console.error("Juso callback error:", error);
+        // If it fails, show an error instead of just closing
+        document.body.innerHTML = "<h2>Error</h2><p>Could not process address. Please close this window and try again.</p>";
+      }
+    }
+  </script>
+</head>
+<body onload="sendAddressToParent()">
+  <p>Processing... Please wait.</p>
+</body>
+</html>

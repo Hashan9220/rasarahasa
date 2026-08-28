@@ -1,0 +1,18 @@
+.star-rating2 {
+  display: inline-flex;
+  gap: 2px;
+  line-height: 1;
+}
+
+.star2 {
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.star2.filled {
+  color: #ffc107;
+}
+
+.star2.empty {
+  color: #e0e0e0;
+}

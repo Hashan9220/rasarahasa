@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Rasa Rahasa</string>
+    <string name="title_activity_main">Rasa Rahasa</string>
+    <string name="package_name">com.rasarahasa.app</string>
+    <string name="custom_url_scheme">com.rasarahasa.app</string>
+</resources>

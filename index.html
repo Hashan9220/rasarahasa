@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/rasarahasa-logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <title>South Asia Mart Korea | Online Shopping for Sri Lankan, Nepali, Indian, Pakistani & Asian Products</title>
+  <meta name="description"
+    content="Shop authentic South Asian groceries and products in South Korea! We deliver Sri Lankan, Indian, Pakistani, Bangladeshi, and Nepali items anywhere in Korea. Easy online shopping for foreigners with fast home delivery.">
+  <meta name="keywords"
+    content="South Asia Mart Korea, online shopping Korea, Sri Lankan food Korea, Indian groceries Korea, Pakistani products Korea, Bangladeshi spices Korea, Nepali products Korea, foreigner shopping Korea, Asian store Korea, halal products Korea, home delivery Korea">
+  <meta name="author" content="South Asia Mart Korea">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="geo.region" content="KR">
+  <meta name="geo.placename" content="South Korea">
+  <meta name="geo.position" content="37.5665;126.9780">
+  <meta name="ICBM" content="37.5665, 126.9780">
+  <meta property="og:title" content="South Asia Mart Korea | Online Shopping for South Asian Products">
+  <meta property="og:description"
+    content="Buy Sri Lankan, Indian, Pakistani, Bangladeshi, and Nepali products in South Korea with fast home delivery for foreigners.">
+  <meta property="og:image"
+    content="https://res.cloudinary.com/dqvv7yahd/image/upload/v1758768781/food_uploads/q4ctxdk84vnnaje5oxuj.png">
+  <meta property="og:url" content="https://www.rasarahasa.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_KR_sn_np">
+  <script src="https://cdn.iamport.kr/js/iamport.payment-1.2.0.js"></script>
+
+  <script type="text/javascript">
+    function jusoCallBack(
+      roadFullAddr,
+      roadAddrPart1,
+      addrDetail,
+      roadAddrPart2,
+      engAddr,
+      jibunAddr,
+      zipNo
+    ) {
+      // ✅ Send selected address data back to parent window
+      window.opener.postMessage(
+        {
+          type: "JUSO_SELECTED",
+          data: {
+            roadFullAddr,
+            roadAddrPart1,
+            addrDetail,
+            roadAddrPart2,
+            engAddr,
+            jibunAddr,
+            zipNo,
+          },
+        },
+        "*"
+      );
+
+      window.close();
+    }
+  </script>
+  <!-- <title>Food Order Web </title> -->
+  <script src="https://cdn.lordicon.com/lordicon.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

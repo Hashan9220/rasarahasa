@@ -1,0 +1,589 @@
+/* =========
+   Compact full-width banner constraints
+   ========= */
+.nyb-banner {
+  position: relative;
+  width: 100%;
+  /* requested */
+  overflow: hidden;
+  border-radius: 10px;
+
+  /* Gradient background */
+  background: linear-gradient(135deg, #dc2626 0%, #f43f5e 50%, #f97316 100%);
+}
+
+/* If embedded in a tighter container, still behave */
+.nyb-compact {
+  border-radius: 20px;
+  /* full width strip feel */
+}
+
+/* On very small screens reduce height further */
+@media (max-width: 360px) {
+  .nyb-banner {
+    min-height: 300px;
+    max-height: 480px;
+  }
+}
+
+/* =========
+   Background effects
+   ========= */
+.nyb-bgPattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+}
+
+.nyb-bgRadial {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%,
+      rgba(255, 255, 255, 0.85),
+      transparent 55%);
+}
+
+.nyb-bgGlow {
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(circle at 20% 80%, rgba(252, 211, 77, 0.35), transparent 55%);
+  filter: blur(8px);
+}
+
+/* =========
+   Particles (smaller travel distance for small height)
+   ========= */
+.nyb-particle {
+  position: absolute;
+  opacity: 0.55;
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* =========
+   Stars
+   ========= */
+.nyb-star {
+  position: absolute;
+  pointer-events: none;
+}
+
+.nyb-star1 {
+  top: 18px;
+  left: 16px;
+}
+
+.nyb-star2 {
+  top: 70px;
+  right: 18px;
+}
+
+.nyb-starIconSmall {
+  width: 18px;
+  height: 18px;
+}
+
+.nyb-starIconTiny {
+  width: 14px;
+  height: 14px;
+}
+
+.nyb-starYellow300 {
+  color: #fcd34d;
+  fill: #fcd34d;
+}
+
+.nyb-starYellow200 {
+  color: #fde68a;
+  fill: #fde68a;
+}
+
+/* =========
+   Content layout: responsive grid that collapses cleanly
+   ========= */
+.nyb-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  color: #ffffff;
+
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 14px;
+
+  padding: 16px;
+  align-items: center;
+}
+
+/* Compact variant */
+.nyb-contentCompact {
+  padding: 14px;
+}
+
+/* Collapse to single column on small devices */
+@media (max-width: 640px) {
+  .nyb-content {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px;
+    align-content: center;
+  }
+}
+
+/* Left column */
+.nyb-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+/* Right column */
+.nyb-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+/* On small screens, right section becomes a row (2 cards side-by-side) */
+@media (max-width: 640px) {
+  .nyb-right {
+    gap: 8px;
+  }
+}
+
+/* =========
+   Logo (smaller)
+   ========= */
+.nyb-logoWrap {
+  display: inline-flex;
+  width: fit-content;
+}
+
+.nyb-logoCircle {
+  width: 96px;
+  height: 96px;
+  background: #ffffff;
+  border-radius: 9999px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 18px 30px -14px rgba(0, 0, 0, 0.35);
+  border: 4px solid #fcd34d;
+  img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.nyb-logoCircleCompact {
+  width: 56px;
+  height: 56px;
+  border-width: 3px;
+  box-shadow: 0 14px 24px -16px rgba(0, 0, 0, 0.4);
+}
+
+.nyb-logoText {
+  font-size: 36px;
+  font-weight: 800;
+  color: #dc2626;
+}
+
+.nyb-logoTextCompact {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+
+/* =========
+   Headline area (small + readable)
+   ========= */
+.nyb-heading {
+  text-align: left;
+}
+
+.nyb-headingCompact {
+  margin-top: 0;
+}
+
+.nyb-kicker {
+  display: inline-flex;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  padding: 6px 10px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  backdrop-filter: blur(10px);
+}
+
+.nyb-title {
+  margin: 8px 0 0 0;
+  font-weight: 900;
+  line-height: 1.08;
+  filter: drop-shadow(0 18px 18px rgba(0, 0, 0, 0.25));
+
+  span {
+    font-weight: 400;
+    font-size: 16px;
+  }
+}
+
+.nyb-titleCompact {
+  font-size: 26px;
+}
+
+@media (max-width: 640px) {
+  .nyb-titleCompact {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .nyb-titleCompact {
+    font-size: 18px;
+  }
+}
+
+.nyb-subtitle {
+  margin-top: 6px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (max-width: 360px) {
+  .nyb-subtitle {
+    font-size: 12px;
+  }
+}
+
+/* =========
+   Badges
+   ========= */
+.nyb-badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.nyb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 7px 10px;
+  border-radius: 9999px;
+
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+
+  backdrop-filter: blur(10px);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nyb-badgeIcon {
+  width: 16px;
+  height: 16px;
+  color: #fde68a;
+}
+
+/* =========
+   Offers: compact cards
+   ========= */
+.nyb-offers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.nyb-offersCompact {
+  gap: 10px;
+}
+
+/* On small devices, use 2 columns for cards if space allows */
+@media (max-width: 640px) {
+  .nyb-offers {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}
+
+/* On very small devices, go back to 1 column (avoid squish) */
+@media (max-width: 360px) {
+  .nyb-offers {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nyb-offerCard {
+  background: rgba(255, 255, 255, 0.20);
+  backdrop-filter: blur(12px);
+
+  border-radius: 16px;
+  padding: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 18px 30px -18px rgba(0, 0, 0, 0.35);
+
+  transform: translateZ(0);
+  transition: transform 220ms ease;
+}
+
+.nyb-offerCardCompact {
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.nyb-offerCard:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 640px) {
+
+  /* Avoid hover scaling issues on mobile */
+  .nyb-offerCard:hover {
+    transform: none;
+  }
+}
+
+.nyb-offerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.nyb-offerIconWrap {
+  background: #fcd34d;
+  border-radius: 9999px;
+  padding: 10px;
+  flex: 0 0 auto;
+}
+
+.nyb-offerIconWrapCompact {
+  padding: 8px;
+}
+
+.nyb-offerIcon {
+  width: 28px;
+  height: 28px;
+  color: #dc2626;
+}
+
+.nyb-offerIconCompact {
+  width: 18px;
+  height: 18px;
+}
+
+.nyb-offerTitle {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+
+.nyb-offerTitleCompact {
+  font-size: 14px;
+}
+
+.nyb-offerDesc {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.nyb-offerDescCompact {
+  font-size: 12px;
+}
+
+/* =========
+   Bottom sparkles (small)
+   ========= */
+.nyb-bottomSparkles {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 4px;
+  pointer-events: none;
+}
+
+.nyb-bottomSparklesCompact {
+  justify-content: flex-end;
+}
+
+@media (max-width: 640px) {
+  .nyb-bottomSparkles {
+    justify-content: center;
+  }
+}
+
+.nyb-sparkle {
+  width: 18px;
+  height: 18px;
+}
+
+.nyb-sparkleBig {
+  width: 22px;
+  height: 22px;
+}
+
+.nyb-sparkle300 {
+  color: #fcd34d;
+}
+
+.nyb-sparkle200 {
+  color: #fde68a;
+}
+
+/* =========
+   Border
+   ========= */
+.nyb-borderGlow {
+  position: absolute;
+  inset: 0;
+  border: 3px solid rgba(252, 211, 77, 0.45);
+  pointer-events: none;
+}
+
+.nyb-borderGlowCompact {
+  border-width: 2px;
+}
+
+/* =========
+   Animations (Tailwind-like + custom)
+   ========= */
+
+/* pulse */
+@keyframes nyb-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .6;
+  }
+}
+
+.nyb-animatePulse {
+  animation: nyb-pulse 2.1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ping */
+@keyframes nyb-ping {
+
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.nyb-animatePing {
+  animation: nyb-ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* bounce (for micro bounce if needed) */
+@keyframes nyb-bounce {
+
+  0%,
+  100% {
+    transform: translateY(-16%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+.nyb-animateBounce {
+  animation: nyb-bounce 1s infinite;
+}
+
+/* float: reduced travel for 350px height */
+@keyframes nyb-float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(420px) rotate(180deg);
+  }
+
+  100% {
+    transform: translateY(840px) rotate(360deg);
+  }
+}
+
+.nyb-animateFloat {
+  animation-name: nyb-float;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* bounce slow */
+@keyframes nyb-bounce-slow {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.nyb-animateBounceSlow {
+  animation: nyb-bounce-slow 2.2s ease-in-out infinite;
+}
+
+/* slide down */
+@keyframes nyb-slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nyb-animateSlideDown {
+  animation: nyb-slide-down 650ms ease-out;
+}
+
+/* fade-in-up */
+@keyframes nyb-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nyb-animateFadeInUp {
+  animation: nyb-fade-in-up 650ms ease-out;
+  opacity: 0;
+  animation-fill-mode: forwards;
+}

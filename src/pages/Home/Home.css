@@ -1,0 +1,116 @@
+.main-home{
+    padding: 0;
+}
+.padded-layout{
+    padding: 0 14%;
+}
+@media (max-width:1160px) {
+    .padded-layout{
+        padding: 0 80px;
+        margin: 0  auto;
+    }
+    
+}
+@media (max-width:860px) {
+    .padded-layout{
+        padding: 0 30px;
+        margin: 0  auto;
+    }
+    
+}
+@media (max-width:360px) {
+    .padded-layout{
+        padding: 0 10px;
+        margin: 0  auto;
+    }
+    
+}
+/* ==================== HOME FAMILY PACK SECTION ==================== */
+.home-family-bundle-section {
+  padding: 60px 5%;
+  background-color: #fdfdfd; /* Light neutral to separate from other sections */
+}
+
+.home-family-bundle-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styling */
+.bundle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.bundle-titles .subtitle {
+  color: tomato;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.bundle-titles h2 {
+  margin: 5px 0 0 0;
+  font-size: 32px;
+  color: #2d3436;
+}
+
+.explore-more-link {
+  text-decoration: none;
+  color: #636e72;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+}
+
+.explore-more-link:hover {
+  color: tomato;
+  border-bottom: 2px solid tomato;
+}
+
+/* THE GRID SYSTEM (Fixes the 100% width issue) */
+.family-packs-grid {
+  display: grid;
+  /* This creates 4 columns on desktop, and automatically adjusts as screen shrinks */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Adjustment for the Card Component to fit the Grid */
+.family-card {
+  width: 100%; /* Now it takes 100% of the GRID CELL, not the whole screen */
+  max-width: 320px; /* Limits size on very large screens */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .bundle-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .family-packs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-family-bundle-section {
+    padding: 40px 20px;
+  }
+  
+  .family-packs-grid {
+    grid-template-columns: 1fr; /* Stack only on small mobile */
+  }
+}

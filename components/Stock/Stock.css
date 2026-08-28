@@ -1,0 +1,12 @@
+.stock-container{
+    width: max-content;
+    display: flex;
+    height: auto;
+    flex-wrap: nowrap;
+    padding: 0px 15px;
+    p{
+        color: tomato;
+        font-size: clamp(12px, 4vw, 16px);
+        font-weight: 400;
+    }
+}

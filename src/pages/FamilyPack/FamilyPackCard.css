@@ -1,0 +1,126 @@
+.family-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    position: relative;
+}
+
+.family-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(255, 99, 71, 0.15);
+}
+
+/* --- Image Collage Styling --- */
+.family-card-image-container {
+    height: 180px;
+    background: #fdf2f0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.pack-preview-collage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.collage-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    position: absolute;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.img-0 { top: 20%; left: 15%; z-index: 3; }
+.img-1 { top: 35%; left: 35%; z-index: 2; width: 100px; height: 100px; }
+.img-2 { top: 20%; left: 55%; z-index: 1; }
+
+.pack-badge {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: tomato;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 5;
+}
+
+/* --- Cart Controls --- */
+.family-add-btn, .family-counter {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.family-add-btn span { font-weight: 600; font-size: 13px; color: #444; }
+.family-add-btn img { width: 20px; }
+
+.family-counter img { width: 25px; cursor: pointer; }
+.family-counter p { font-weight: 700; margin: 0 5px; }
+
+/* --- Info Section --- */
+.family-card-info {
+    padding: 15px;
+}
+
+.family-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.family-title-row h4 { margin: 0; font-size: 17px; color: #222; }
+
+.pack-tag {
+    font-size: 10px;
+    text-transform: uppercase;
+    background: #fff0ed;
+    color: tomato;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 800;
+}
+
+.family-desc {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.family-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.stock-warning {
+    color: #e53e3e;
+    font-size: 11px;
+    font-weight: 600;
+    margin: 0;
+}

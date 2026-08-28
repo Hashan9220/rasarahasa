@@ -1,0 +1,171 @@
+.delete-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.delete-card {
+  width: 100%;
+  max-width: 650px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e3e3e3;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.delete-title {
+  font-size: 26px;
+  color: tomato;
+  margin-bottom: 10px;
+}
+
+.delete-description {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.info-box {
+  background: #fafafa;
+  border-left: 4px solid tomato;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.warning-box {
+  background: #ffe6e6;
+  border-left: 4px solid red;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+
+}
+
+.warning-box h3 {
+  margin-bottom: 8px;
+  color: #b30000;
+}
+
+.warning-box ul {
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.warning-box ul li {
+  font-size: 14px;
+  margin-bottom:4px;
+}
+
+.verify-form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.verify-form label {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.input-field {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.verify-btn {
+  background: tomato;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+.verify-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.msg {
+  padding: 8px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.msg.error {
+  background: #ffcccc;
+  color: #900;
+}
+
+.msg.success {
+  background: #d6ffe0;
+  color: #107c28;
+}
+
+.delete-action {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.delete-btn {
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  color: white;
+  transition: 0.25s;
+}
+
+.delete-btn.disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.delete-btn.active {
+  background: red;
+  cursor: pointer;
+}
+
+.delete-btn.active:hover {
+  background: #b30000;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+  .delete-card {
+    padding: 18px;
+  }
+
+  .delete-title {
+    font-size: 22px;
+  }
+
+  .delete-description {
+    font-size: 13px;
+  }
+
+  .delete-btn {
+    width: 100%;
+  }
+
+  .verify-btn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 900px) {
+  .delete-card {
+    padding: 30px;
+  }
+}

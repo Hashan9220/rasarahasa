@@ -1,0 +1,26 @@
+.watermarked-img.food-item-image {
+  object-fit: cover;
+  width: 210px;
+  height: 190px;
+}
+
+.watermarked-img.main-big-img {
+  width: 100%;
+  max-width: 400px;
+  min-width: 250px;
+  max-height: 400px;
+  height: 100%;
+}
+.watermarked-img.image-i{
+  height: 90px;
+  width: 90px;
+}
+
+@media (max-width:860px) {
+    
+    .watermarked-img.food-item-image{
+        height: 115px;
+        width:148px;
+        object-fit: cover;
+    }
+  }

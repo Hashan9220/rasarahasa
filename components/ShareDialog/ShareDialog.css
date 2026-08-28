@@ -1,0 +1,133 @@
+.share-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: tomato;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.share-btn:hover {
+  background-color: #ff4a33;
+}
+
+.share-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.share-dialog {
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+.share-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.share-header h3 {
+  color: tomato;
+  margin: 0;
+}
+
+.close-icon {
+  cursor: pointer;
+  color: tomato;
+}
+
+.share-link-box {
+  display: flex;
+  margin-top: 15px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.share-link-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: black;
+}
+
+.copy-btn {
+  background-color: tomato;
+  color: white;
+  border: none;
+  padding: 0 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.copy-btn:hover {
+  background-color: #ff4a33;
+}
+
+.share-options {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.share-options button {
+  background: tomato;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.share-options button:hover {
+  background-color: #ff4a33;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .share-dialog {
+    width: 95%;
+    padding: 16px;
+  }
+
+  .share-options {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .share-options button {
+    justify-content: center;
+  }
+}

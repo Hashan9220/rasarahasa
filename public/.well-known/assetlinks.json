@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "sds_rasa_rahasa",
+      "package_name": "com.rasarahasa.www.twa",
+      "sha256_cert_fingerprints": [
+        "66:F0:A1:0D:F2:28:36:3D:FE:8F:28:E8:7D:5D:81:1A:6E:73:26:AF:C8:D4:2E:A3:01:C5:E8:75:CE:5F:A0:F9"
+      ]
+    }
+  }
+]

@@ -1,0 +1,504 @@
+.success-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe5e5 0%, #fff0f5 50%, #ffe5f0 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.kpop-doll {
+    position: absolute;
+    font-size: 80px;
+    animation: float 3s ease-in-out infinite;
+    z-index: 1;
+}
+
+.doll-left {
+    top: 10%;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.doll-right {
+    top: 20%;
+    right: 5%;
+    animation-delay: 1s;
+}
+
+.sparkle {
+    position: absolute;
+    font-size: 30px;
+    animation: twinkle 2s ease-in-out infinite;
+}
+
+.sparkle-1 {
+    top: 15%;
+    left: 15%;
+    animation-delay: 0s;
+}
+
+.sparkle-2 {
+    top: 25%;
+    right: 20%;
+    animation-delay: 0.5s;
+}
+
+.sparkle-3 {
+    bottom: 20%;
+    left: 10%;
+    animation-delay: 1s;
+}
+
+.sparkle-4 {
+    bottom: 15%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+.success-card {
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(255, 99, 71, 0.2);
+    padding: 48px 40px;
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    animation: slideUp 0.6s ease-out;
+}
+
+.success-icon-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.success-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff6347 0%, #ff4757 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scaleIn 0.5s ease-out 0.2s both;
+}
+
+.checkmark {
+    width: 60px;
+    height: 60px;
+}
+
+.checkmark-circle {
+    stroke: white;
+    stroke-width: 2;
+    stroke-dasharray: 166;
+    stroke-dashoffset: 166;
+    animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) 0.4s forwards;
+}
+
+.checkmark-check {
+    stroke: white;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+.success-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ff6347;
+    text-align: center;
+    margin: 0 0 12px 0;
+}
+
+.success-message {
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+    margin: 0 0 24px 0;
+    line-height: 1.5;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e8f5e9;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin: 0 auto 32px auto;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.status-icon {
+    width: 20px;
+    height: 20px;
+    background: #4caf50;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-text {
+    color: #2e7d32;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.receipt-section {
+    background: #fff8f5;
+    border: 2px dashed #ff6347;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.receipt-preview {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.receipt-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #ffe5e5;
+}
+
+.receipt-icon {
+    font-size: 40px;
+}
+
+.receipt-brand {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ff6347;
+    margin: 0;
+}
+
+.receipt-subtitle {
+    font-size: 14px;
+    color: #999;
+    margin: 4px 0 0 0;
+}
+
+.receipt-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.receipt-label {
+    color: #666;
+    font-size: 14px;
+}
+
+.receipt-value {
+    color: #333;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.view-receipt-btn {
+    width: 100%;
+    margin-top: 16px;
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff6347 0%, #ff4757 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.view-receipt-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 99, 71, 0.3);
+}
+
+.view-receipt-btn:active {
+    transform: translateY(0);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff6347 0%, #ff4757 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 99, 71, 0.3);
+}
+
+.btn-secondary {
+    background: white;
+    color: #ff6347;
+    border: 2px solid #ff6347;
+}
+
+.btn-secondary:hover {
+    background: #fff5f5;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 99, 71, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-icon {
+    font-size: 18px;
+}
+
+.thank-you {
+    text-align: center;
+    padding-top: 24px;
+    border-top: 1px solid #ffe5e5;
+}
+
+.thank-you p {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #ff6347;
+    font-weight: 600;
+}
+
+.sub-text {
+    font-size: 14px;
+    color: #999;
+    font-weight: 400;
+}
+
+.floating-hearts {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    font-size: 24px;
+    animation: floatUp 5s ease-in infinite;
+    opacity: 0;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 1s;
+}
+
+.heart:nth-child(3) {
+    left: 60%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(4) {
+    left: 80%;
+    animation-delay: 3s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes stroke {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(10deg);
+    }
+}
+
+@keyframes twinkle {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+}
+
+@keyframes floatUp {
+    0% {
+        bottom: -50px;
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    10% {
+        opacity: 0.6;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        bottom: 100%;
+        opacity: 0;
+        transform: translateX(50px);
+    }
+}
+
+@media (max-width: 768px) {
+    .success-card {
+        padding: 32px 24px;
+    }
+
+    .success-title {
+        font-size: 26px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .kpop-doll {
+        font-size: 50px;
+    }
+
+    .sparkle {
+        font-size: 20px;
+    }
+}
+
+@media (max-width:530px) {
+    .success-container{
+        padding: 7px;
+    }
+    .success-card {
+        padding: 15px 8px;
+    }
+
+    .success-title {
+        font-size: 22px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .kpop-doll {
+        font-size: 50px;
+    }
+
+    .sparkle {
+        font-size: 20px;
+    }
+
+    .receipt-section {
+        padding: 14px;
+    }
+
+    .receipt-preview {
+        padding: 10px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 5px 8px;
+    }
+    .receipt-header{
+        gap: 1px;
+    }
+    .receipt-brand{
+        font-size: 14px;
+    }
+}

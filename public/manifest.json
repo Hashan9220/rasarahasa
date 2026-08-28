@@ -1,0 +1,27 @@
+{
+  "short_name": "Rasa Rahasa",
+  "name": "SDS Rasa Rahasa",
+  "description": "Online Shopping Platform",
+  "icons": [
+    {
+      "src": "./rasarahasa-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./rasarahasa-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "portrait-primary",
+  "theme_color": "#ff6347",
+  "background_color": "#ffffff",
+  "screenshots": [],
+  "shortcuts": [],
+  "protocol_handlers": []
+}
+

@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidelines Violation Policy - RASA RAHASA SDS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #9b59b6;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-left: 4px solid #9b59b6;
+            padding-left: 15px;
+            background-color: #f8f3fc;
+            padding: 10px 0 10px 15px;
+            margin-left: -10px;
+            border-radius: 0 5px 5px 0;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            border-left: 2px solid #95a5a6;
+            padding-left: 10px;
+        }
+        .company-info {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-left: 4px solid #34495e;
+        }
+        .contact-info {
+            background-color: #f8f3fc;
+            padding: 15px;
+            border-left: 4px solid #9b59b6;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        ul, ol {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .violation-minor {
+            background-color: #fff3cd;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        .violation-moderate {
+            background-color: #fff5e6;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+            margin: 15px 0;
+        }
+        .violation-severe {
+            background-color: #f8d7da;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #dc3545;
+            margin: 15px 0;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        .success-box {
+            background-color: #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+            margin: 15px 0;
+        }
+        .info-box {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #17a2b8;
+            margin: 15px 0;
+        }
+        .purple-box {
+            background-color: #e8daef;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #9b59b6;
+            margin: 15px 0;
+        }
+        .important {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .penalty-tag {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 0.85em;
+            margin-left: 10px;
+        }
+        .penalty-minor {
+            background-color: #ffc107;
+            color: #856404;
+        }
+        .penalty-moderate {
+            background-color: #ff9800;
+            color: #8b4513;
+        }
+        .penalty-severe {
+            background-color: #dc3545;
+            color: white;
+        }
+        .date-field {
+            background-color: #f8f9fa;
+            padding: 5px 10px;
+            border-radius: 3px;
+            border: 1px dashed #6c757d;
+            display: inline-block;
+        }
+        .footer-note {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+            font-style: italic;
+            color: #6c757d;
+            text-align: center;
+        }
+        strong {
+            color: #2c3e50;
+        }
+        .section-divider {
+            border-top: 2px solid #dee2e6;
+            margin: 35px 0;
+        }
+        .three-column {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .column-item {
+            padding: 15px;
+            border-radius: 5px;
+            border: 2px solid;
+        }
+        .column-minor {
+            border-color: #ffc107;
+            background-color: #fffbf0;
+        }
+        .column-moderate {
+            border-color: #ff9800;
+            background-color: #fff8f0;
+        }
+        .column-severe {
+            border-color: #dc3545;
+            background-color: #fff5f5;
+        }
+        .appeal-process {
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px solid #4a90e2;
+        }
+        .reporting-box {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #4caf50;
+        }
+        .step-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #9b59b6;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .notification-method {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 5px;
+            background-color: #e8daef;
+            border-radius: 20px;
+            border: 1px solid #9b59b6;
+            font-size: 0.9em;
+        }
+    </style>
+      <style>
+        button{
+            outline: none;
+            background-color: #d4eeff;
+            border: 2px solid #34495e;
+            padding: 5px 10px;
+            font-size: 16px
+            
+        }
+        button.active{
+            background-color: #3498db;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+     <div class="lang-switcher">
+        <button id="btn-en" class="active">English</button>
+        <button id="btn-ko">한국어</button>
+    </div>
+    
+    <div id="en" class="container">
+        <h1>Guidelines Violation Policy</h1>
+        
+        <div class="company-info">
+            <strong>RASA RAHASA SDS</strong><br>
+            <strong>Effective Date:</strong> <span class="date-field">October 3, 2025</span><br>
+            <strong>Last Updated:</strong> <span class="date-field">October 3, 2025</span>
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>This Guidelines Violation Policy ("Policy") outlines how RASA RAHASA SDS ("we," "our," "us," or "Company") handles violations of our Terms of Use, community guidelines, and platform rules. This policy ensures a safe, respectful, and secure environment for all users of our online and offline shopping platform.</p>
+        
+        <div class="contact-info">
+            <strong>Contact Information:</strong>
+            <ul>
+                <li><strong>Company:</strong> RASA RAHASA SDS</li>
+                <li><strong>Location:</strong> Busan, South Korea</li>
+                <li><strong>Email:</strong> sdsrasarahasa77@gmail.com</li>
+                <li><strong>Phone:</strong> 010-2734-2771, 010-7506-8810, 010-7525-8860</li>
+            </ul>
+        </div>
+
+        <h2>2. Violation Classification System</h2>
+        <p>We classify violations into three categories based on their severity and impact on our platform and community:</p>
+
+        <div class="three-column">
+            <div class="column-item column-minor">
+                <h4>🟡 Minor Violations</h4>
+                <p><strong>1 Day Suspension</strong></p>
+            </div>
+            <div class="column-item column-moderate">
+                <h4>🟠 Moderate Violations</h4>
+                <p><strong>1 Week Suspension</strong></p>
+            </div>
+            <div class="column-item column-severe">
+                <h4>🔴 Severe Violations</h4>
+                <p><strong>Permanent Ban</strong></p>
+            </div>
+        </div>
+
+        <h3>2.1 Minor Violations <span class="penalty-tag penalty-minor">1 Day Suspension</span></h3>
+        <div class="violation-minor">
+            <p><strong>Definition:</strong> Less serious infractions that disrupt platform experience but don't pose significant security risks.</p>
+            
+            <p><strong>Examples Include:</strong></p>
+            <ul>
+                <li><strong>Fraudulent Names:</strong> Using fake names or impersonating others</li>
+                <li><strong>Inappropriate Language:</strong> Using bad words or mild offensive language</li>
+                <li><strong>Minor Spam:</strong> Posting repetitive content or minor promotional violations</li>
+                <li><strong>Profile Misuse:</strong> Using inappropriate but non-explicit profile information</li>
+                <li><strong>Order Manipulation:</strong> Minor attempts to manipulate order processes</li>
+            </ul>
+            
+            <p><strong>Penalty:</strong> Temporary suspension for <strong>1 day</strong></p>
+        </div>
+
+        <h3>2.2 Moderate Violations <span class="penalty-tag penalty-moderate">1 Week Suspension</span></h3>
+        <div class="violation-moderate">
+            <p><strong>Definition:</strong> More serious infractions that significantly impact user experience and platform integrity.</p>
+            
+            <p><strong>Examples Include:</strong></p>
+            <ul>
+                <li><strong>Rude Communication:</strong> Using rude, disrespectful, or offensive words in chat boxes</li>
+                <li><strong>Inappropriate Reviews:</strong> Posting rude, offensive, or inappropriate content in review areas</li>
+                <li><strong>Harassment:</strong> Moderate level harassment of other users or staff</li>
+                <li><strong>Content Violations:</strong> Posting inappropriate content that doesn't meet severe criteria</li>
+                <li><strong>Platform Misuse:</strong> Misusing platform features in ways that affect other users</li>
+                <li><strong>Repeated Minor Violations:</strong> Multiple minor violations after warnings</li>
+            </ul>
+            
+            <p><strong>Immediate Actions:</strong></p>
+            <ul>
+                <li><strong>Immediate warning issued</strong></li>
+                <li><strong>Content removal</strong> - offending content is immediately deleted</li>
+                <li><strong>Content posting restrictions</strong> may be applied</li>
+            </ul>
+            
+            <p><strong>Penalty:</strong> Temporary suspension for <strong>1 week</strong></p>
+        </div>
+
+        <h3>2.3 Severe Violations <span class="penalty-tag penalty-severe">Permanent Ban</span></h3>
+        <div class="violation-severe">
+            <p><strong>Definition:</strong> Critical infractions that pose serious security risks, legal concerns, or significant harm to the platform and community.</p>
+            
+            <p><strong>Examples Include:</strong></p>
+            
+            <p><strong>System Security Breaches:</strong></p>
+            <ul>
+                <li>Modifying internal programs or code</li>
+                <li>Attempting to crack authentication systems</li>
+                <li>Bypassing payment security measures</li>
+                <li>Unauthorized access attempts to user data or systems</li>
+            </ul>
+            
+            <p><strong>Cyber Attacks:</strong></p>
+            <ul>
+                <li>Participating in DDoS (Distributed Denial of Service) attacks</li>
+                <li>Data cracking or hacking attempts</li>
+                <li>Malware distribution or system exploitation</li>
+            </ul>
+            
+            <p><strong>Serious Harassment:</strong></p>
+            <ul>
+                <li>Harmful, threatening, or harassing content on profiles</li>
+                <li>Severe harassment in chat communications</li>
+                <li>Threatening or harmful content in reviews</li>
+                <li>Sexual harassment or explicit content</li>
+                <li>Threatening behavior toward other users or staff</li>
+            </ul>
+            
+            <p class="important">⚠️ Penalty: PERMANENT account termination (no warnings given)</p>
+        </div>
+
+        <h2>3. Warning System</h2>
+
+        <h3>3.1 Warning Process</h3>
+        <div class="warning-box">
+            <ul>
+                <li><strong>Three-Strike System:</strong> Users receive up to <strong>3 warnings</strong> before account suspension</li>
+                <li><strong>Warning Accumulation:</strong> Warnings accumulate across all violation types (except severe)</li>
+                <li><strong>Warning Reset:</strong> Warnings may reset after 6 months of good behavior</li>
+                <li><strong>Immediate Action:</strong> Severe violations result in immediate permanent termination without warnings</li>
+            </ul>
+        </div>
+
+        <h3>3.2 Warning Notifications</h3>
+        <p>Users are notified of warnings through:</p>
+        <div class="purple-box">
+            <span class="notification-method">📧 Email Notification</span>
+            <span class="notification-method">💬 Direct Message</span>
+            <span class="notification-method">🔔 Pop-up Dialog Box</span>
+            <span class="notification-method">📋 Help Center Notification</span>
+        </div>
+
+        <h3>3.3 Warning Details</h3>
+        <p>Each warning includes:</p>
+        <ul>
+            <li><strong>Specific violation</strong> description</li>
+            <li><strong>Evidence</strong> of the violation (when applicable)</li>
+            <li><strong>Policy reference</strong> that was violated</li>
+            <li><strong>Consequence</strong> of continued violations</li>
+            <li><strong>Appeal information</strong> and process</li>
+            <li><strong>Improvement guidance</strong> for future conduct</li>
+        </ul>
+
+        <h2>4. Penalty System and Enforcement</h2>
+
+        <h3>4.1 Suspension Types</h3>
+
+        <div class="violation-minor">
+            <h4>Minor Violation Suspension (1 Day):</h4>
+            <ul>
+                <li><strong>Account Access:</strong> Completely restricted</li>
+                <li><strong>Duration:</strong> 24 hours from violation time</li>
+                <li><strong>Features Affected:</strong> All platform features inaccessible</li>
+                <li><strong>Orders:</strong> Existing orders continue processing</li>
+                <li><strong>Communication:</strong> User notified via email and login dialog</li>
+            </ul>
+        </div>
+
+        <div class="violation-moderate">
+            <h4>Moderate Violation Suspension (1 Week):</h4>
+            <ul>
+                <li><strong>Account Access:</strong> Completely restricted</li>
+                <li><strong>Duration:</strong> 7 days from violation time</li>
+                <li><strong>Features Affected:</strong> All platform features inaccessible</li>
+                <li><strong>Orders:</strong> Existing orders continue processing</li>
+                <li><strong>Communication:</strong> User notified via email and login dialog</li>
+                <li><strong>Content:</strong> Violating content permanently removed</li>
+            </ul>
+        </div>
+
+        <div class="violation-severe">
+            <h4>Severe Violation Termination (Permanent):</h4>
+            <ul>
+                <li><strong>Account Access:</strong> Permanently disabled</li>
+                <li><strong>Duration:</strong> Indefinite</li>
+                <li><strong>Features Affected:</strong> Complete platform ban</li>
+                <li><strong>Orders:</strong> Current orders cancelled (refunds processed)</li>
+                <li><strong>Data:</strong> Account data retained for legal/security purposes</li>
+                <li><strong>Communication:</strong> User notified via email and login dialog</li>
+            </ul>
+        </div>
+
+        <h3>4.2 Content Removal</h3>
+        <ul>
+            <li><strong>Immediate Removal:</strong> Violating content is removed immediately upon detection</li>
+            <li><strong>No Recovery:</strong> Removed content cannot be restored</li>
+            <li><strong>Backup:</strong> We may retain copies for investigation and appeals</li>
+            <li><strong>Notification:</strong> Users are informed about content removal</li>
+        </ul>
+
+        <h2>5. Reporting System</h2>
+
+        <h3>5.1 Anonymous Reporting</h3>
+        <div class="reporting-box">
+            <p><strong>🔒 Anonymous Reporting is Our Main Agenda</strong></p>
+            <ul>
+                <li><strong>Primary Method:</strong> Anonymous reporting is our preferred approach</li>
+                <li><strong>User Privacy:</strong> Reporter identity is protected and never disclosed</li>
+                <li><strong>Optional Identification:</strong> Users may optionally provide identification for follow-up</li>
+                <li><strong>Report Types:</strong> All violation types can be reported anonymously</li>
+            </ul>
+        </div>
+
+        <h3>5.2 How to Report Violations</h3>
+        
+        <p><strong>Available Methods:</strong></p>
+        <ul>
+            <li><strong>Help Center:</strong> Dedicated reporting section in Help Center</li>
+            <li><strong>In-Platform Reporting:</strong> Report buttons on profiles, reviews, and chat messages</li>
+            <li><strong>Email Reports:</strong> Send detailed reports to sdsrasarahasa77@gmail.com</li>
+            <li><strong>Phone Reports:</strong> Call our support lines for urgent violations</li>
+        </ul>
+
+        <div class="info-box">
+            <p><strong>Required Information:</strong></p>
+            <ul>
+                <li><strong>Violation Type:</strong> Select from minor, moderate, or severe categories</li>
+                <li><strong>User/Content Details:</strong> Specify the violating user or content</li>
+                <li><strong>Evidence:</strong> Screenshots, chat logs, or other supporting evidence</li>
+                <li><strong>Description:</strong> Detailed description of the violation</li>
+                <li><strong>Contact Info:</strong> Optional for follow-up (if not reporting anonymously)</li>
+            </ul>
+        </div>
+
+        <h3>5.3 Report Processing</h3>
+        <ul>
+            <li><strong>Investigation Time:</strong> All reports investigated within 24-48 hours</li>
+            <li><strong>Evidence Review:</strong> Thorough review of all submitted evidence</li>
+            <li><strong>Action Decision:</strong> Appropriate action taken based on investigation</li>
+            <li><strong>Reporter Notification:</strong> Anonymous feedback provided when contact info available</li>
+            <li><strong>Appeal Consideration:</strong> Reports may be reconsidered during appeals</li>
+        </ul>
+
+        <h2>6. Appeal Process</h2>
+
+        <h3>6.1 Appeal Eligibility</h3>
+        <div class="appeal-process">
+            <p><strong>Who Can Appeal:</strong></p>
+            <ul>
+                <li>Users with minor violation suspensions</li>
+                <li>Users with moderate violation suspensions</li>
+                <li>Users with severe violation terminations</li>
+                <li><strong>No Restrictions:</strong> All users can appeal regardless of violation type</li>
+            </ul>
+            
+            <p><strong>When to Appeal:</strong></p>
+            <ul>
+                <li><strong>Immediate:</strong> Appeals can be submitted immediately after penalty</li>
+                <li><strong>Time Limit:</strong> Appeals accepted up to 30 days after penalty</li>
+                <li><strong>Multiple Appeals:</strong> Users may submit one appeal per violation</li>
+            </ul>
+        </div>
+
+        <h3>6.2 Appeal Submission Process</h3>
+
+        <p><strong>Access Method:</strong></p>
+        <div class="success-box">
+            <ul>
+                <li><strong>Help Center:</strong> Available to all users including banned accounts</li>
+                <li><strong>Dedicated Section:</strong> Special appeal section for suspended/terminated users</li>
+                <li><strong>Login Alternative:</strong> Banned users can access Help Center without logging in</li>
+            </ul>
+        </div>
+
+        <p><strong>Required Information:</strong></p>
+        <ul>
+            <li><strong>Account Details:</strong> Username, email, and phone number</li>
+            <li><strong>Violation Reference:</strong> Violation ID or date of penalty</li>
+            <li><strong>Appeal Reason:</strong> Detailed explanation of why the penalty should be reconsidered</li>
+            <li><strong>Evidence:</strong> Any supporting evidence or documentation</li>
+            <li><strong>Contact Method:</strong> Preferred method for appeal response</li>
+        </ul>
+
+        <p><strong>Submission Methods:</strong></p>
+        <ul>
+            <li><strong>Online Form:</strong> Through Help Center appeal form</li>
+            <li><strong>Email:</strong> Send appeal to sdsrasarahasa77@gmail.com with subject "APPEAL - [Username]"</li>
+            <li><strong>Phone:</strong> Call support lines for urgent appeal discussions</li>
+        </ul>
+
+        <h3>6.3 Appeal Review Process</h3>
+
+        <p><strong>Review Timeline:</strong></p>
+        <ul>
+            <li><strong>Initial Review:</strong> 3-5 business days for initial assessment</li>
+            <li><strong>Detailed Investigation:</strong> Up to 10 business days for complex cases</li>
+            <li><strong>Severe Cases:</strong> May require additional time for thorough investigation</li>
+            <li><strong>Emergency Appeals:</strong> Urgent cases reviewed within 24 hours</li>
+        </ul>
+
+        <div class="purple-box">
+            <p><strong>Review Criteria:</strong></p>
+            <ul>
+                <li><strong>Evidence Accuracy:</strong> Verification of original violation evidence</li>
+                <li><strong>Context Analysis:</strong> Consideration of circumstances surrounding violation</li>
+                <li><strong>User History:</strong> Review of user's overall platform conduct</li>
+                <li><strong>Policy Application:</strong> Ensuring correct policy interpretation and application</li>
+                <li><strong>Technical Issues:</strong> Investigation of potential system errors</li>
+            </ul>
+        </div>
+
+        <p><strong>Appeal Outcomes:</strong></p>
+        <ul>
+            <li><strong>Appeal Approved:</strong> Penalty removed, account restored, apology issued</li>
+            <li><strong>Appeal Partially Approved:</strong> Penalty reduced (e.g., permanent to temporary)</li>
+            <li><strong>Appeal Denied:</strong> Original penalty maintained, additional explanation provided</li>
+            <li><strong>Appeal Under Review:</strong> More time needed for investigation</li>
+        </ul>
+
+        <h2>7. Communication and Notifications</h2>
+
+        <h3>7.1 Violation Notifications</h3>
+        
+        <p><strong>Email Notifications:</strong></p>
+        <ul>
+            <li><strong>Subject Line:</strong> "RASA RAHASA - Account Violation Notice"</li>
+            <li><strong>Content:</strong> Detailed violation description, policy reference, penalty information</li>
+            <li><strong>Appeal Information:</strong> Instructions for submitting appeals</li>
+            <li><strong>Contact Details:</strong> Customer service contact information</li>
+        </ul>
+
+        <p><strong>Platform Messages:</strong></p>
+        <ul>
+            <li><strong>Direct Messages:</strong> In-platform notification system</li>
+            <li><strong>Dashboard Alerts:</strong> Visible notifications on user dashboard</li>
+            <li><strong>Persistent Notices:</strong> Notifications remain until acknowledged</li>
+        </ul>
+
+        <p><strong>Login Dialog Boxes:</strong></p>
+        <ul>
+            <li><strong>Banned Account Access:</strong> Special dialog for suspended/terminated accounts</li>
+            <li><strong>Violation Summary:</strong> Brief violation description and penalty duration</li>
+            <li><strong>Appeal Links:</strong> Direct links to appeal submission process</li>
+            <li><strong>Contact Information:</strong> Immediate access to customer support</li>
+        </ul>
+
+        <h3>7.2 Appeal Status Updates</h3>
+        <div class="info-box">
+            <p><strong>Regular Updates:</strong></p>
+            <ul>
+                <li><strong>Confirmation:</strong> Appeal receipt confirmation within 24 hours</li>
+                <li><strong>Progress Updates:</strong> Status updates every 3-5 days during review</li>
+                <li><strong>Final Decision:</strong> Detailed explanation of appeal outcome</li>
+                <li><strong>Next Steps:</strong> Clear instructions for next actions (if applicable)</li>
+            </ul>
+        </div>
+
+        <h2>8. Help Center Access</h2>
+
+        <h3>8.1 Universal Access</h3>
+        <div class="success-box">
+            <ul>
+                <li><strong>All Users:</strong> Available to both active and banned users</li>
+                <li><strong>No Login Required:</strong> Accessible without account login for banned users</li>
+                <li><strong>24/7 Availability:</strong> Always accessible for reporting and appeals</li>
+                <li><strong>Multiple Languages:</strong> Available in Korean, English, and other Asian languages</li>
+            </ul>
+        </div>
+
+        <h3>8.2 Help Center Features</h3>
+        
+        <p><strong>For Banned Users:</strong></p>
+        <ul>
+            <li><strong>Appeal Submission:</strong> Dedicated appeal forms and processes</li>
+            <li><strong>Violation Information:</strong> Detailed explanation of violations and policies</li>
+            <li><strong>Contact Methods:</strong> Multiple ways to reach customer support</li>
+            <li><strong>FAQ Section:</strong> Common questions about violations and appeals</li>
+        </ul>
+
+        <p><strong>For All Users:</strong></p>
+        <ul>
+            <li><strong>Reporting Tools:</strong> Anonymous and identified reporting options</li>
+            <li><strong>Policy Information:</strong> Complete guidelines and violation explanations</li>
+            <li><strong>Prevention Tips:</strong> Guidance on avoiding violations</li>
+            <li><strong>Community Standards:</strong> Clear explanation of expected behavior</li>
+        </ul>
+
+        <h2>9. Data and Privacy During Violations</h2>
+
+        <h3>9.1 Data Handling</h3>
+        
+        <p><strong>Account Data:</strong></p>
+        <ul>
+            <li><strong>Suspended Accounts:</strong> Data preserved during suspension period</li>
+            <li><strong>Terminated Accounts:</strong> Data retained for legal and security purposes</li>
+            <li><strong>Appeal Period:</strong> All data preserved during appeal process</li>
+            <li><strong>Privacy Protection:</strong> Data access limited to authorized personnel only</li>
+        </ul>
+
+        <p><strong>Evidence Preservation:</strong></p>
+        <ul>
+            <li><strong>Violation Evidence:</strong> Stored securely for appeals and legal purposes</li>
+            <li><strong>User Reports:</strong> Anonymous reporter information protected</li>
+            <li><strong>Communication Logs:</strong> Relevant communications preserved for investigation</li>
+            <li><strong>Retention Period:</strong> Data retained according to South Korean legal requirements</li>
+        </ul>
+
+        <h3>9.2 Privacy Rights</h3>
+        <div class="purple-box">
+            <p><strong>User Rights During Violations:</strong></p>
+            <ul>
+                <li><strong>Data Access:</strong> Users can request access to violation-related data</li>
+                <li><strong>Privacy Protection:</strong> Personal information remains protected</li>
+                <li><strong>Third-Party Sharing:</strong> No sharing of violation data with third parties</li>
+                <li><strong>Legal Compliance:</strong> All data handling complies with South Korean privacy laws</li>
+            </ul>
+        </div>
+
+        <h2>10. Special Considerations</h2>
+
+        <h3>10.1 Repeat Offenders</h3>
+        <div class="warning-box">
+            <ul>
+                <li><strong>Same Rules Apply:</strong> No different rules for repeat offenders</li>
+                <li><strong>Warning Reset:</strong> Warnings may reset after 6 months of good behavior</li>
+                <li><strong>Pattern Recognition:</strong> Severe violations always result in immediate termination</li>
+                <li><strong>Appeal Rights:</strong> All users maintain equal appeal rights regardless of history</li>
+            </ul>
+        </div>
+
+        <h3>10.2 Cultural and Language Considerations</h3>
+        <ul>
+            <li><strong>Language Barriers:</strong> Understanding of language differences in communication</li>
+            <li><strong>Cultural Context:</strong> Consideration of cultural differences in behavior interpretation</li>
+            <li><strong>Translation Services:</strong> Support available in multiple languages</li>
+            <li><strong>Education Approach:</strong> Focus on education rather than punishment when appropriate</li>
+        </ul>
+
+        <h3>10.3 Technical Issues</h3>
+        <ul>
+            <li><strong>System Errors:</strong> Investigation of potential technical causes for violations</li>
+            <li><strong>False Positives:</strong> Thorough review to prevent wrongful penalties</li>
+            <li><strong>Bug Reports:</strong> Consideration of system bugs that may cause apparent violations</li>
+            <li><strong>Technical Support:</strong> Assistance with technical issues that may lead to violations</li>
+        </ul>
+
+        <h2>11. Policy Updates and Changes</h2>
+
+        <h3>11.1 Policy Modifications</h3>
+        
+        <p><strong>Update Process:</strong></p>
+        <ul>
+            <li><strong>Regular Review:</strong> Policy reviewed quarterly for effectiveness</li>
+            <li><strong>User Feedback:</strong> Incorporation of user feedback and suggestions</li>
+            <li><strong>Legal Compliance:</strong> Updates to maintain legal compliance</li>
+            <li><strong>Platform Evolution:</strong> Modifications based on platform growth and changes</li>
+        </ul>
+
+        <p><strong>Notification of Changes:</strong></p>
+        <ul>
+            <li><strong>Email Notifications:</strong> All users notified of significant policy changes</li>
+            <li><strong>Platform Announcements:</strong> In-platform notifications of updates</li>
+            <li><strong>Help Center Updates:</strong> Updated information available immediately</li>
+            <li><strong>Grace Period:</strong> 30-day grace period for users to understand new policies</li>
+        </ul>
+
+        <h2>12. Legal Framework</h2>
+
+        <h3>12.1 Jurisdiction and Compliance</h3>
+        <div class="info-box">
+            <ul>
+                <li><strong>South Korean Law:</strong> All violations and penalties governed by South Korean law</li>
+                <li><strong>Legal Cooperation:</strong> Cooperation with law enforcement for severe violations</li>
+                <li><strong>Court Procedures:</strong> Legal proceedings follow South Korean legal framework</li>
+                <li><strong>International Users:</strong> All users subject to South Korean legal jurisdiction</li>
+            </ul>
+        </div>
+
+        <h3>12.2 Law Enforcement Cooperation</h3>
+        <ul>
+            <li><strong>Severe Violations:</strong> Reporting of criminal violations to appropriate authorities</li>
+            <li><strong>Data Sharing:</strong> Legal sharing of evidence when required by law</li>
+            <li><strong>Investigation Support:</strong> Full cooperation with official investigations</li>
+            <li><strong>User Protection:</strong> Balance between law enforcement cooperation and user privacy</li>
+        </ul>
+
+        <h2>13. Contact Information for Violations</h2>
+
+        <h3>13.1 Immediate Support</h3>
+        <div class="contact-info">
+            <strong>Email:</strong> sdsrasarahasa77@gmail.com<br>
+            <strong>Phone:</strong> 010-2734-2771, 010-7506-8810, 010-7525-8860<br>
+            <strong>Help Center:</strong> Available 24/7 through platform<br>
+            <strong>Emergency Line:</strong> <span class="date-field">010-2734-2771</span>
+        </div>
+
+        <h3>13.2 Business Hours Support</h3>
+        <ul>
+            <li><strong>Regular Hours:</strong> <span class="date-field">9am - 8pm (11 hours)</span></li>
+            <li><strong>Response Time:</strong> 24-48 hours for non-emergency matters</li>
+            <li><strong>Language Support:</strong> Korean, English, and other Asian languages</li>
+            <li><strong>Location:</strong> Busan, South Korea</li>
+        </ul>
+
+        <h2>14. Conclusion</h2>
+        <div class="success-box">
+            <p>This Guidelines Violation Policy ensures fair, consistent, and transparent handling of all platform violations. We are committed to maintaining a safe, respectful, and secure environment for all users while providing appropriate opportunities for appeal and rehabilitation.</p>
+            
+            <p><strong>Key Principles:</strong></p>
+            <ul>
+                <li><strong>Equal Treatment:</strong> All users are treated equally regardless of account status, purchase history, or personal characteristics</li>
+                <li><strong>Continuous Improvement:</strong> This policy evolves based on user feedback, legal requirements, and platform development</li>
+                <li><strong>Community Safety:</strong> Our primary goal is protecting all community members while maintaining fair enforcement</li>
+            </ul>
+        </div>
+
+        <div class="section-divider"></div>
+        
+        <div class="footer-note">
+            <strong>Effective Date:</strong> <span class="date-field">October 3, 2025</span><br>
+            <strong>Last Updated:</strong> <span class="date-field">October 3, 2025</span><br><br>
+            For questions about this Guidelines Violation Policy, contact us through any of the methods listed above. We are committed to clear communication and fair enforcement of our community standards.
+        </div>
+    </div>
+
+
+    <div id="ko" class="container">
+        <h1>가이드라인 위반 정책</h1>
+        
+        <div class="company-info">
+            <strong>RASA RAHASA SDS</strong><br>
+            <strong>시행일:</strong> <span class="date-field">October 3, 2025</span><br>
+            <strong>최종 업데이트:</strong> <span class="date-field">October 3, 2025</span>
+        </div>
+
+        <h2>1. 소개</h2>
+        <p>본 가이드라인 위반 정책("정책")은 RASA RAHASA SDS("당사", "저희", "우리")가 이용약관, 커뮤니티 가이드라인 및 플랫폼 규칙 위반을 어떻게 처리하는지 설명합니다. 본 정책은 온라인 및 오프라인 쇼핑 플랫폼의 모든 사용자를 위한 안전하고 존중받으며 보안이 유지되는 환경을 보장합니다.</p>
+        
+        <div class="contact-info">
+            <strong>연락처 정보:</strong>
+            <ul>
+                <li><strong>회사명:</strong> RASA RAHASA SDS</li>
+                <li><strong>위치:</strong> 대한민국 부산광역시</li>
+                <li><strong>이메일:</strong> sdsrasarahasa77@gmail.com</li>
+                <li><strong>전화:</strong> 010-2734-2771, 010-7506-8810, 010-7525-8860</li>
+            </ul>
+        </div>
+
+        <h2>2. 위반 분류 체계</h2>
+        <p>당사는 위반 행위의 심각도와 플랫폼 및 커뮤니티에 미치는 영향에 따라 세 가지 범주로 분류합니다:</p>
+
+        <div class="three-column">
+            <div class="column-item column-minor">
+                <h4>🟡 경미한 위반</h4>
+                <p><strong>1일 정지</strong></p>
+            </div>
+            <div class="column-item column-moderate">
+                <h4>🟠 중간 위반</h4>
+                <p><strong>1주일 정지</strong></p>
+            </div>
+            <div class="column-item column-severe">
+                <h4>🔴 심각한 위반</h4>
+                <p><strong>영구 차단</strong></p>
+            </div>
+        </div>
+
+        <h3>2.1 경미한 위반 <span class="penalty-tag penalty-minor">1일 정지</span></h3>
+        <div class="violation-minor">
+            <p><strong>정의:</strong> 플랫폼 경험을 방해하지만 중대한 보안 위험을 초래하지 않는 덜 심각한 위반입니다.</p>
+            
+            <p><strong>다음이 포함됩니다:</strong></p>
+            <ul>
+                <li><strong>사기성 이름:</strong> 가짜 이름 사용 또는 타인 사칭</li>
+                <li><strong>부적절한 언어:</strong> 욕설 또는 경미한 공격적인 언어 사용</li>
+                <li><strong>경미한 스팸:</strong> 반복적인 콘텐츠 게시 또는 경미한 홍보 위반</li>
+                <li><strong>프로필 오용:</strong> 부적절하지만 노골적이지 않은 프로필 정보 사용</li>
+                <li><strong>주문 조작:</strong> 주문 프로세스를 조작하려는 경미한 시도</li>
+            </ul>
+            
+            <p><strong>처벌:</strong> <strong>1일</strong> 임시 정지</p>
+        </div>
+
+        <h3>2.2 중간 위반 <span class="penalty-tag penalty-moderate">1주일 정지</span></h3>
+        <div class="violation-moderate">
+            <p><strong>정의:</strong> 사용자 경험과 플랫폼 무결성에 크게 영향을 미치는 더 심각한 위반입니다.</p>
+            
+            <p><strong>다음이 포함됩니다:</strong></p>
+            <ul>
+                <li><strong>무례한 의사소통:</strong> 채팅 상자에서 무례하고 경멸적이거나 공격적인 말 사용</li>
+                <li><strong>부적절한 리뷰:</strong> 리뷰 영역에 무례하고 공격적이거나 부적절한 콘텐츠 게시</li>
+                <li><strong>괴롭힘:</strong> 다른 사용자나 직원에 대한 중간 수준의 괴롭힘</li>
+                <li><strong>콘텐츠 위반:</strong> 심각한 기준에는 미치지 않는 부적절한 콘텐츠 게시</li>
+                <li><strong>플랫폼 오용:</strong> 다른 사용자에게 영향을 미치는 방식으로 플랫폼 기능 오용</li>
+                <li><strong>반복적인 경미한 위반:</strong> 경고 후 여러 차례 경미한 위반</li>
+            </ul>
+            
+            <p><strong>즉각적인 조치:</strong></p>
+            <ul>
+                <li><strong>즉시 경고 발행</strong></li>
+                <li><strong>콘텐츠 제거</strong> - 위반 콘텐츠는 즉시 삭제됩니다</li>
+                <li><strong>콘텐츠 게시 제한</strong>이 적용될 수 있습니다</li>
+            </ul>
+            
+            <p><strong>처벌:</strong> <strong>1주일</strong> 임시 정지</p>
+        </div>
+
+        <h3>2.3 심각한 위반 <span class="penalty-tag penalty-severe">영구 차단</span></h3>
+        <div class="violation-severe">
+            <p><strong>정의:</strong> 심각한 보안 위험, 법적 문제 또는 플랫폼과 커뮤니티에 상당한 피해를 초래하는 중대한 위반입니다.</p>
+            
+            <p><strong>다음이 포함됩니다:</strong></p>
+            
+            <p><strong>시스템 보안 침해:</strong></p>
+            <ul>
+                <li>내부 프로그램 또는 코드 수정</li>
+                <li>인증 시스템 해킹 시도</li>
+                <li>결제 보안 조치 우회</li>
+                <li>사용자 데이터 또는 시스템에 대한 무단 액세스 시도</li>
+            </ul>
+            
+            <p><strong>사이버 공격:</strong></p>
+            <ul>
+                <li>DDoS(분산 서비스 거부) 공격 참여</li>
+                <li>데이터 해킹 또는 크래킹 시도</li>
+                <li>악성 코드 배포 또는 시스템 악용</li>
+            </ul>
+            
+            <p><strong>심각한 괴롭힘:</strong></p>
+            <ul>
+                <li>프로필에 해롭거나 위협적이거나 괴롭히는 콘텐츠</li>
+                <li>채팅 통신에서 심각한 괴롭힘</li>
+                <li>리뷰에 위협적이거나 해로운 콘텐츠</li>
+                <li>성희롱 또는 노골적인 콘텐츠</li>
+                <li>다른 사용자나 직원에 대한 위협적인 행동</li>
+            </ul>
+            
+            <p class="important">⚠️ 처벌: 영구 계정 종료 (경고 없음)</p>
+        </div>
+
+        <h2>3. 경고 시스템</h2>
+
+        <h3>3.1 경고 프로세스</h3>
+        <div class="warning-box">
+            <ul>
+                <li><strong>3회 경고 시스템:</strong> 사용자는 계정 정지 전 최대 <strong>3회의 경고</strong>를 받습니다</li>
+                <li><strong>경고 누적:</strong> 경고는 모든 위반 유형에 걸쳐 누적됩니다 (심각한 위반 제외)</li>
+                <li><strong>경고 재설정:</strong> 6개월 동안 양호한 행동을 유지하면 경고가 재설정될 수 있습니다</li>
+                <li><strong>즉각 조치:</strong> 심각한 위반은 경고 없이 즉시 영구 종료됩니다</li>
+            </ul>
+        </div>
+
+        <h3>3.2 경고 알림</h3>
+        <p>사용자는 다음을 통해 경고를 통지받습니다:</p>
+        <div class="purple-box">
+            <span class="notification-method">📧 이메일 알림</span>
+            <span class="notification-method">💬 다이렉트 메시지</span>
+            <span class="notification-method">🔔 팝업 대화상자</span>
+            <span class="notification-method">📋 헬프센터 알림</span>
+        </div>
+
+        <h3>3.3 경고 세부사항</h3>
+        <p>각 경고에는 다음이 포함됩니다:</p>
+        <ul>
+            <li><strong>구체적인 위반</strong> 설명</li>
+            <li>위반에 대한 <strong>증거</strong> (해당되는 경우)</li>
+            <li>위반된 <strong>정책 참조</strong></li>
+            <li>계속되는 위반의 <strong>결과</strong></li>
+            <li><strong>이의신청 정보</strong> 및 절차</li>
+            <li>향후 행동에 대한 <strong>개선 지침</strong></li>
+        </ul>
+
+        <h2>4. 처벌 시스템 및 집행</h2>
+
+        <h3>4.1 정지 유형</h3>
+
+        <div class="violation-minor">
+            <h4>경미한 위반 정지 (1일):</h4>
+            <ul>
+                <li><strong>계정 액세스:</strong> 완전히 제한됨</li>
+                <li><strong>기간:</strong> 위반 시점부터 24시간</li>
+                <li><strong>영향 받는 기능:</strong> 모든 플랫폼 기능 액세스 불가</li>
+                <li><strong>주문:</strong> 기존 주문은 계속 처리됨</li>
+                <li><strong>통신:</strong> 이메일 및 로그인 대화상자를 통해 사용자에게 통지</li>
+            </ul>
+        </div>
+
+        <div class="violation-moderate">
+            <h4>중간 위반 정지 (1주일):</h4>
+            <ul>
+                <li><strong>계정 액세스:</strong> 완전히 제한됨</li>
+                <li><strong>기간:</strong> 위반 시점부터 7일</li>
+                <li><strong>영향 받는 기능:</strong> 모든 플랫폼 기능 액세스 불가</li>
+                <li><strong>주문:</strong> 기존 주문은 계속 처리됨</li>
+                <li><strong>통신:</strong> 이메일 및 로그인 대화상자를 통해 사용자에게 통지</li>
+                <li><strong>콘텐츠:</strong> 위반 콘텐츠 영구 제거됨</li>
+            </ul>
+        </div>
+
+        <div class="violation-severe">
+            <h4>심각한 위반 종료 (영구):</h4>
+            <ul>
+                <li><strong>계정 액세스:</strong> 영구적으로 비활성화됨</li>
+                <li><strong>기간:</strong> 무기한</li>
+                <li><strong>영향 받는 기능:</strong> 플랫폼 완전 차단</li>
+                <li><strong>주문:</strong> 현재 주문 취소됨 (환불 처리됨)</li>
+                <li><strong>데이터:</strong> 법적/보안 목적으로 계정 데이터 보관됨</li>
+                <li><strong>통신:</strong> 이메일 및 로그인 대화상자를 통해 사용자에게 통지</li>
+            </ul>
+        </div>
+
+        <h3>4.2 콘텐츠 제거</h3>
+        <ul>
+            <li><strong>즉시 제거:</strong> 위반 콘텐츠는 감지 즉시 제거됩니다</li>
+            <li><strong>복구 불가:</strong> 제거된 콘텐츠는 복원할 수 없습니다</li>
+            <li><strong>백업:</strong> 조사 및 이의신청을 위해 사본을 보관할 수 있습니다</li>
+            <li><strong>알림:</strong> 사용자에게 콘텐츠 제거에 대해 알립니다</li>
+        </ul>
+
+        <h2>5. 신고 시스템</h2>
+
+        <h3>5.1 익명 신고</h3>
+        <div class="reporting-box">
+            <p><strong>🔒 익명 신고는 당사의 주요 의제입니다</strong></p>
+            <ul>
+                <li><strong>주요 방법:</strong> 익명 신고가 우선 접근 방식입니다</li>
+                <li><strong>사용자 개인정보:</strong> 신고자의 신원은 보호되며 절대 공개되지 않습니다</li>
+                <li><strong>선택적 신원 확인:</strong> 사용자는 후속 조치를 위해 선택적으로 신원을 제공할 수 있습니다</li>
+                <li><strong>신고 유형:</strong> 모든 위반 유형을 익명으로 신고할 수 있습니다</li>
+            </ul>
+        </div>
+
+        <h3>5.2 위반 신고 방법</h3>
+        
+        <p><strong>이용 가능한 방법:</strong></p>
+        <ul>
+            <li><strong>헬프센터:</strong> 헬프센터의 전용 신고 섹션</li>
+            <li><strong>플랫폼 내 신고:</strong> 프로필, 리뷰 및 채팅 메시지의 신고 버튼</li>
+            <li><strong>이메일 신고:</strong> sdsrasarahasa77@gmail.com으로 상세한 신고서 전송</li>
+            <li><strong>전화 신고:</strong> 긴급 위반의 경우 지원 라인으로 전화</li>
+        </ul>
+
+        <div class="info-box">
+            <p><strong>필요한 정보:</strong></p>
+            <ul>
+                <li><strong>위반 유형:</strong> 경미한, 중간 또는 심각한 범주 선택</li>
+                <li><strong>사용자/콘텐츠 세부정보:</strong> 위반 사용자 또는 콘텐츠 명시</li>
+                <li><strong>증거:</strong> 스크린샷, 채팅 로그 또는 기타 뒷받침 증거</li>
+                <li><strong>설명:</strong> 위반에 대한 상세한 설명</li>
+                <li><strong>연락처 정보:</strong> 후속 조치를 위한 선택사항 (익명 신고가 아닌 경우)</li>
+            </ul>
+        </div>
+
+        <h3>5.3 신고 처리</h3>
+        <ul>
+            <li><strong>조사 시간:</strong> 모든 신고는 24-48시간 내에 조사됩니다</li>
+            <li><strong>증거 검토:</strong> 제출된 모든 증거를 철저히 검토합니다</li>
+            <li><strong>조치 결정:</strong> 조사에 기반하여 적절한 조치를 취합니다</li>
+            <li><strong>신고자 알림:</strong> 연락처 정보가 있는 경우 익명 피드백 제공</li>
+            <li><strong>이의신청 고려:</strong> 이의신청 중 신고가 재검토될 수 있습니다</li>
+        </ul>
+
+        <h2>6. 이의신청 절차</h2>
+
+        <h3>6.1 이의신청 자격</h3>
+        <div class="appeal-process">
+            <p><strong>이의신청 가능 대상:</strong></p>
+            <ul>
+                <li>경미한 위반 정지를 받은 사용자</li>
+                <li>중간 위반 정지를 받은 사용자</li>
+                <li>심각한 위반 종료를 받은 사용자</li>
+                <li><strong>제한 없음:</strong> 모든 사용자는 위반 유형에 관계없이 이의신청 가능</li>
+            </ul>
+            
+            <p><strong>이의신청 시기:</strong></p>
+            <ul>
+                <li><strong>즉시:</strong> 처벌 후 즉시 이의신청 제출 가능</li>
+                <li><strong>시간 제한:</strong> 처벌 후 30일까지 이의신청 접수</li>
+                <li><strong>다중 이의신청:</strong> 사용자는 위반당 한 번의 이의신청 제출 가능</li>
+            </ul>
+        </div>
+
+        <h3>6.2 이의신청 제출 절차</h3>
+
+        <p><strong>액세스 방법:</strong></p>
+        <div class="success-box">
+            <ul>
+                <li><strong>헬프센터:</strong> 차단된 계정을 포함한 모든 사용자 이용 가능</li>
+                <li><strong>전용 섹션:</strong> 정지/종료된 사용자를 위한 특별 이의신청 섹션</li>
+                <li><strong>로그인 대안:</strong> 차단된 사용자는 로그인 없이 헬프센터 액세스 가능</li>
+            </ul>
+        </div>
+
+        <p><strong>필요한 정보:</strong></p>
+        <ul>
+            <li><strong>계정 세부정보:</strong> 사용자명, 이메일 및 전화번호</li>
+            <li><strong>위반 참조:</strong> 위반 ID 또는 처벌 날짜</li>
+            <li><strong>이의신청 사유:</strong> 처벌이 재검토되어야 하는 이유에 대한 상세한 설명</li>
+            <li><strong>증거:</strong> 뒷받침 증거 또는 문서</li>
+            <li><strong>연락 방법:</strong> 이의신청 답변을 위한 선호 방법</li>
+        </ul>
+
+        <p><strong>제출 방법:</strong></p>
+        <ul>
+            <li><strong>온라인 양식:</strong> 헬프센터 이의신청 양식을 통해</li>
+            <li><strong>이메일:</strong> "APPEAL - [사용자명]" 제목으로 sdsrasarahasa77@gmail.com으로 이의신청 전송</li>
+            <li><strong>전화:</strong> 긴급 이의신청 논의를 위해 지원 라인으로 전화</li>
+        </ul>
+
+        <h3>6.3 이의신청 검토 절차</h3>
+
+        <p><strong>검토 일정:</strong></p>
+        <ul>
+            <li><strong>초기 검토:</strong> 초기 평가를 위한 3-5 영업일</li>
+            <li><strong>상세 조사:</strong> 복잡한 사례의 경우 최대 10 영업일</li>
+            <li><strong>심각한 사례:</strong> 철저한 조사를 위해 추가 시간이 필요할 수 있습니다</li>
+            <li><strong>긴급 이의신청:</strong> 긴급한 경우 24시간 내 검토</li>
+        </ul>
+
+        <div class="purple-box">
+            <p><strong>검토 기준:</strong></p>
+            <ul>
+                <li><strong>증거 정확성:</strong> 원래 위반 증거의 검증</li>
+                <li><strong>상황 분석:</strong> 위반을 둘러싼 상황의 고려</li>
+                <li><strong>사용자 이력:</strong> 사용자의 전반적인 플랫폼 행동 검토</li>
+                <li><strong>정책 적용:</strong> 올바른 정책 해석 및 적용 보장</li>
+                <li><strong>기술적 문제:</strong> 잠재적 시스템 오류 조사</li>
+            </ul>
+        </div>
+
+        <p><strong>이의신청 결과:</strong></p>
+        <ul>
+            <li><strong>이의신청 승인:</strong> 처벌 제거, 계정 복원, 사과 발행</li>
+            <li><strong>이의신청 부분 승인:</strong> 처벌 감경 (예: 영구에서 임시로)</li>
+            <li><strong>이의신청 거부:</strong> 원래 처벌 유지, 추가 설명 제공</li>
+            <li><strong>이의신청 검토 중:</strong> 조사를 위한 추가 시간 필요</li>
+        </ul>
+
+        <h2>7. 통신 및 알림</h2>
+
+        <h3>7.1 위반 알림</h3>
+        
+        <p><strong>이메일 알림:</strong></p>
+        <ul>
+            <li><strong>제목 줄:</strong> "RASA RAHASA - 계정 위반 통지"</li>
+            <li><strong>내용:</strong> 상세한 위반 설명, 정책 참조, 처벌 정보</li>
+            <li><strong>이의신청 정보:</strong> 이의신청 제출 지침</li>
+            <li><strong>연락처 세부정보:</strong> 고객 서비스 연락처 정보</li>
+        </ul>
+
+        <p><strong>플랫폼 메시지:</strong></p>
+        <ul>
+            <li><strong>다이렉트 메시지:</strong> 플랫폼 내 알림 시스템</li>
+            <li><strong>대시보드 알림:</strong> 사용자 대시보드의 표시 알림</li>
+            <li><strong>지속적인 통지:</strong> 확인할 때까지 알림 유지</li>
+        </ul>
+
+        <p><strong>로그인 대화상자:</strong></p>
+        <ul>
+            <li><strong>차단된 계정 액세스:</strong> 정지/종료된 계정을 위한 특별 대화상자</li>
+            <li><strong>위반 요약:</strong> 간단한 위반 설명 및 처벌 기간</li>
+            <li><strong>이의신청 링크:</strong> 이의신청 제출 프로세스로 직접 연결</li>
+            <li><strong>연락처 정보:</strong> 고객 지원에 즉시 액세스</li>
+        </ul>
+
+        <h3>7.2 이의신청 상태 업데이트</h3>
+        <div class="info-box">
+            <p><strong>정기적인 업데이트:</strong></p>
+            <ul>
+                <li><strong>확인:</strong> 24시간 내 이의신청 접수 확인</li>
+                <li><strong>진행 상황 업데이트:</strong> 검토 중 3-5일마다 상태 업데이트</li>
+                <li><strong>최종 결정:</strong> 이의신청 결과에 대한 상세한 설명</li>
+                <li><strong>다음 단계:</strong> 다음 조치를 위한 명확한 지침 (해당되는 경우)</li>
+            </ul>
+        </div>
+
+        <h2>8. 헬프센터 액세스</h2>
+
+        <h3>8.1 보편적 액세스</h3>
+        <div class="success-box">
+            <ul>
+                <li><strong>모든 사용자:</strong> 활성 및 차단된 사용자 모두 이용 가능</li>
+                <li><strong>로그인 불필요:</strong> 차단된 사용자는 계정 로그인 없이 액세스 가능</li>
+                <li><strong>24/7 가용성:</strong> 신고 및 이의신청을 위해 항상 액세스 가능</li>
+                <li><strong>다국어:</strong> 한국어, 영어 및 기타 아시아 언어로 제공</li>
+            </ul>
+        </div>
+
+        <h3>8.2 헬프센터 기능</h3>
+        
+        <p><strong>차단된 사용자를 위한:</strong></p>
+        <ul>
+            <li><strong>이의신청 제출:</strong> 전용 이의신청 양식 및 절차</li>
+            <li><strong>위반 정보:</strong> 위반 및 정책에 대한 상세한 설명</li>
+            <li><strong>연락 방법:</strong> 고객 지원에 연락하는 여러 방법</li>
+            <li><strong>FAQ 섹션:</strong> 위반 및 이의신청에 대한 일반적인 질문</li>
+        </ul>
+
+        <p><strong>모든 사용자를 위한:</strong></p>
+        <ul>
+            <li><strong>신고 도구:</strong> 익명 및 신원확인 신고 옵션</li>
+            <li><strong>정책 정보:</strong> 완전한 가이드라인 및 위반 설명</li>
+            <li><strong>예방 팁:</strong> 위반을 피하기 위한 지침</li>
+            <li><strong>커뮤니티 기준:</strong> 기대되는 행동에 대한 명확한 설명</li>
+        </ul>
+
+        <h2>9. 위반 중 데이터 및 개인정보</h2>
+
+        <h3>9.1 데이터 처리</h3>
+        
+        <p><strong>계정 데이터:</strong></p>
+        <ul>
+            <li><strong>정지된 계정:</strong> 정지 기간 동안 데이터 보존</li>
+            <li><strong>종료된 계정:</strong> 법적 및 보안 목적으로 데이터 보관</li>
+            <li><strong>이의신청 기간:</strong> 이의신청 절차 중 모든 데이터 보존</li>
+            <li><strong>개인정보 보호:</strong> 데이터 액세스는 승인된 직원에게만 제한</li>
+        </ul>
+
+        <p><strong>증거 보존:</strong></p>
+        <ul>
+            <li><strong>위반 증거:</strong> 이의신청 및 법적 목적으로 안전하게 보관</li>
+            <li><strong>사용자 신고:</strong> 익명 신고자 정보 보호</li>
+            <li><strong>통신 로그:</strong> 조사를 위한 관련 통신 보존</li>
+            <li><strong>보관 기간:</strong> 대한민국 법적 요구사항에 따라 데이터 보관</li>
+        </ul>
+
+        <h3>9.2 개인정보 권리</h3>
+        <div class="purple-box">
+            <p><strong>위반 중 사용자 권리:</strong></p>
+            <ul>
+                <li><strong>데이터 액세스:</strong> 사용자는 위반 관련 데이터에 대한 액세스 요청 가능</li>
+                <li><strong>개인정보 보호:</strong> 개인정보는 보호됩니다</li>
+                <li><strong>제3자 공유:</strong> 위반 데이터를 제3자와 공유하지 않습니다</li>
+                <li><strong>법적 준수:</strong> 모든 데이터 처리는 대한민국 개인정보 보호법을 준수합니다</li>
+            </ul>
+        </div>
+
+        <h2>10. 특별 고려사항</h2>
+
+        <h3>10.1 재범자</h3>
+        <div class="warning-box">
+            <ul>
+                <li><strong>동일한 규칙 적용:</strong> 재범자에 대한 다른 규칙 없음</li>
+                <li><strong>경고 재설정:</strong> 6개월 동안 양호한 행동 후 경고가 재설정될 수 있습니다</li>
+                <li><strong>패턴 인식:</strong> 심각한 위반은 항상 즉시 종료됩니다</li>
+                <li><strong>이의신청 권리:</strong> 모든 사용자는 이력에 관계없이 동등한 이의신청 권리 유지</li>
+            </ul>
+        </div>
+
+        <h3>10.2 문화 및 언어 고려사항</h3>
+        <ul>
+            <li><strong>언어 장벽:</strong> 의사소통의 언어 차이 이해</li>
+            <li><strong>문화적 맥락:</strong> 행동 해석의 문화적 차이 고려</li>
+            <li><strong>번역 서비스:</strong> 여러 언어로 지원 제공</li>
+            <li><strong>교육적 접근:</strong> 적절한 경우 처벌보다 교육에 집중</li>
+        </ul>
+
+        <h3>10.3 기술적 문제</h3>
+        <ul>
+            <li><strong>시스템 오류:</strong> 위반의 잠재적 기술적 원인 조사</li>
+            <li><strong>오탐지:</strong> 부당한 처벌 방지를 위한 철저한 검토</li>
+            <li><strong>버그 신고:</strong> 명백한 위반을 초래할 수 있는 시스템 버그 고려</li>
+            <li><strong>기술 지원:</strong> 위반으로 이어질 수 있는 기술적 문제 지원</li>
+        </ul>
+
+        <h2>11. 정책 업데이트 및 변경사항</h2>
+
+        <h3>11.1 정책 수정</h3>
+        
+        <p><strong>업데이트 프로세스:</strong></p>
+        <ul>
+            <li><strong>정기 검토:</strong> 효과성을 위해 분기별로 정책 검토</li>
+            <li><strong>사용자 피드백:</strong> 사용자 피드백 및 제안 통합</li>
+            <li><strong>법적 준수:</strong> 법적 준수 유지를 위한 업데이트</li>
+            <li><strong>플랫폼 진화:</strong> 플랫폼 성장 및 변화에 기반한 수정</li>
+        </ul>
+
+        <p><strong>변경사항 통지:</strong></p>
+        <ul>
+            <li><strong>이메일 알림:</strong> 모든 사용자에게 중요한 정책 변경사항 알림</li>
+            <li><strong>플랫폼 공지:</strong> 업데이트에 대한 플랫폼 내 알림</li>
+            <li><strong>헬프센터 업데이트:</strong> 즉시 업데이트된 정보 제공</li>
+            <li><strong>유예 기간:</strong> 사용자가 새 정책을 이해할 수 있도록 30일의 유예 기간</li>
+        </ul>
+
+        <h2>12. 법적 체계</h2>
+
+        <h3>12.1 관할권 및 준수</h3>
+        <div class="info-box">
+            <ul>
+                <li><strong>대한민국 법률:</strong> 모든 위반 및 처벌은 대한민국 법률의 지배를 받습니다</li>
+                <li><strong>법 집행 협력:</strong> 심각한 위반에 대한 법 집행 기관과의 협력</li>
+                <li><strong>법원 절차:</strong> 법적 절차는 대한민국 법적 체계를 따릅니다</li>
+                <li><strong>국제 사용자:</strong> 모든 사용자는 대한민국 법적 관할권의 적용을 받습니다</li>
+            </ul>
+        </div>
+
+        <h3>12.2 법 집행 기관 협력</h3>
+        <ul>
+            <li><strong>심각한 위반:</strong> 적절한 당국에 범죄 위반 신고</li>
+            <li><strong>데이터 공유:</strong> 법률에 의해 요구되는 경우 증거의 법적 공유</li>
+            <li><strong>조사 지원:</strong> 공식 조사에 대한 전면 협력</li>
+            <li><strong>사용자 보호:</strong> 법 집행 기관 협력과 사용자 개인정보 간의 균형</li>
+        </ul>
+
+        <h2>13. 위반에 대한 연락처 정보</h2>
+
+        <h3>13.1 즉시 지원</h3>
+        <div class="contact-info">
+            <strong>이메일:</strong> sdsrasarahasa77@gmail.com<br>
+            <strong>전화:</strong> 010-2734-2771, 010-7506-8810, 010-7525-8860<br>
+            <strong>헬프센터:</strong> 플랫폼을 통해 24/7 이용 가능<br>
+            <strong>긴급 라인:</strong> <span class="date-field">[심각한 위반을 위한 긴급 연락처 입력]</span>
+        </div>
+
+        <h3>13.2 영업시간 지원</h3>
+        <ul>
+            <li><strong>정규 시간:</strong> <span class="date-field">[영업시간 입력]</span></li>
+            <li><strong>응답 시간:</strong> 비긴급 사안의 경우 24-48시간</li>
+            <li><strong>언어 지원:</strong> 한국어, 영어 및 기타 아시아 언어</li>
+            <li><strong>위치:</strong> 대한민국 부산광역시</li>
+        </ul>
+
+        <h2>14. 결론</h2>
+        <div class="success-box">
+            <p>본 가이드라인 위반 정책은 모든 플랫폼 위반의 공정하고 일관되며 투명한 처리를 보장합니다. 당사는 공정한 집행을 유지하면서 적절한 이의신청 및 복권 기회를 제공하여 모든 사용자를 위한 안전하고 존중받으며 보안이 유지되는 환경을 유지하는 데 전념합니다.</p>
+            
+            <p><strong>주요 원칙:</strong></p>
+            <ul>
+                <li><strong>평등한 대우:</strong> 모든 사용자는 계정 상태, 구매 이력 또는 개인적 특성에 관계없이 평등하게 대우받습니다</li>
+                <li><strong>지속적인 개선:</strong> 본 정책은 사용자 피드백, 법적 요구사항 및 플랫폼 개발에 기반하여 진화합니다</li>
+                <li><strong>커뮤니티 안전:</strong> 당사의 주요 목표는 공정한 집행을 유지하면서 모든 커뮤니티 구성원을 보호하는 것입니다</li>
+            </ul>
+        </div>
+
+        <div class="section-divider"></div>
+        
+        <div class="footer-note">
+            <strong>시행일:</strong> <span class="date-field">October 3, 2025</span><br>
+            <strong>최종 업데이트:</strong> <span class="date-field">October 3, 2025</span><br><br>
+            본 가이드라인 위반 정책에 대한 질문이 있으시면 위에 나열된 방법을 통해 연락해 주시기 바랍니다. 당사는 커뮤니티 기준의 명확한 소통과 공정한 집행에 전념하고 있습니다.
+        </div>
+    </div>
+ <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const btnEn = document.getElementById('btn-en');
+            const btnKo = document.getElementById('btn-ko');
+
+            const koDiv = document.getElementById('ko')
+            const enDiv = document.getElementById('en')
+            // Function to switch language
+            function switchLanguage(lang) {
+                if (lang === 'en') {
+                    // Show English, hide Korean
+                    enDiv.style.display = "block"
+                    koDiv.style.display = "none"
+                    // Update button styles
+                    btnEn.classList.add('active');
+                    btnKo.classList.remove('active');
+                    // Set html lang attribute
+                    document.documentElement.lang = 'en';
+                } else if (lang === 'ko') {
+                    // Show Korean, hide English
+                    koDiv.style.display = "block"
+                    enDiv.style.display = "none"
+                    // Update button styles
+                    btnKo.classList.add('active');
+                    btnEn.classList.remove('active');
+                    // Set html lang attribute
+                    document.documentElement.lang = 'ko';
+                }
+            }
+
+            // Event listeners for buttons
+            btnEn.addEventListener('click', () => switchLanguage('en'));
+            btnKo.addEventListener('click', () => switchLanguage('ko'));
+
+            // Initial setup - English is default
+            switchLanguage('en');
+        });
+    </script>
+</body>
+</html>

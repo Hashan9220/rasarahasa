@@ -1,0 +1,162 @@
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+ input:focus{
+    border: 2px solid tomato;
+}
+    
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background: #d34a42;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-buttons .cancel {
+  background: #ccc;
+  color: #333;
+}
+.juso-btn {
+  margin-top: 8px;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.juso-btn:hover {
+  background-color: #0f74d2;
+}
+
+/* --- Add these new styles to your AddAddressModal.css --- */
+
+/* Container for the 3 option buttons */
+.address-options {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 25px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Style for each option button */
+.option-btn {
+  flex: 1;
+  padding: 12px 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  text-align: center;
+  color: #848484;
+}
+
+/* Active state for the selected option */
+.option-btn.active {
+  background-color: #fff;
+  border-color: tomato;
+  color: tomato;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.option-btn:hover:not(.active) {
+  background-color: #e9e9e9;
+  border-color: #b5b5b5;
+}
+
+/* Container for the form inputs that appear */
+/* This ensures consistent spacing */
+.address-form-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Matches the implicit gap between your original inputs */
+  min-height: 150px; /* Give it some space so the modal doesn't "jump" */
+}
+
+/* Specific styling for the textarea in Option 1 */
+.address-form-container textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical; /* Allow vertical resize only */
+  min-height: 120px;
+}
+
+/* Make Juso button full-width */
+.juso-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #555;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+}
+.juso-btn:hover {
+  background-color: #333;
+}
+
+/* Style for read-only fields from Juso */
+.address-form-container input[readOnly] {
+  background-color: #f4f4f4;
+  color: #555;
+  cursor: not-allowed;
+  border: 1px dashed #ccc;
+}
+
+/* Style for the disabled save button */
+.modal-buttons button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.modal-buttons button:disabled:hover {
+  background-color: #ccc;
+}
